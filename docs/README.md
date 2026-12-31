@@ -116,7 +116,7 @@ mkdir -p /opt/smartdns && mkdir -p /opt/smartdns/audit && mkdir -p /opt/smartdns
 ### 3.向smartdns配置文件中写入配置内容
 
 ```
-curl https://testingcf.jsdelivr.net/gh/jklolixxs/SmartDNS_Rule@main/docs/client/smartdns.conf > /opt/smartdns/smartdns.conf && curl https://testingcf.jsdelivr.net/gh/jklolixxs/SmartDNS_Rule@main/docs/client/docker-compose.yml > /opt/docker-compose.yml && curl https://testingcf.jsdelivr.net/gh/jklolixxs/SmartDNS_Rule@main/blackmatrix7/china-list.conf > /opt/smartdns/rules/china-list.conf && curl https://testingcf.jsdelivr.net/gh/jklolixxs/SmartDNS_Rule@main/blackmatrix7/global-list.conf > /opt/smartdns/rules/global-list.conf
+curl https://testingcf.jsdelivr.net/gh/jklolixxs/SmartDNS_Rule@main/docs/client/smartdns.conf > /opt/smartdns/smartdns.conf && curl https://testingcf.jsdelivr.net/gh/jklolixxs/SmartDNS_Rule@main/docs/client/docker-compose.yml > /opt/docker-compose.yml && curl https://testingcf.jsdelivr.net/gh/jklolixxs/SmartDNS_Rule@release-rules/blackmatrix7/china-list.conf > /opt/smartdns/rules/china-list.conf && curl https://testingcf.jsdelivr.net/gh/jklolixxs/SmartDNS_Rule@release-rules/blackmatrix7/global-list.conf > /opt/smartdns/rules/global-list.conf
 ```
 
 （如果下载不成功，请自行打开代理后，再次执行）  
@@ -250,7 +250,7 @@ mkdir -p /opt/smartdns && mkdir -p /opt/smartdns/audit && mkdir -p /opt/smartdns
 ### 3.向smartdns配置文件中写入配置内容
 
 ```
-curl https://testingcf.jsdelivr.net/gh/jklolixxs/SmartDNS_Rule@main/docs/client-proxy/smartdns.conf > /opt/smartdns/smartdns.conf && curl https://testingcf.jsdelivr.net/gh/jklolixxs/SmartDNS_Rule@main/docs/client-proxy/docker-compose.yml > /opt/docker-compose.yml &&curl https://testingcf.jsdelivr.net/gh/jklolixxs/SmartDNS_Rule@main/blackmatrix7/china-list.conf > /opt/smartdns/rules/china-list.conf && curl https://testingcf.jsdelivr.net/gh/jklolixxs/SmartDNS_Rule@main/blackmatrix7/global-list.conf > /opt/smartdns/rules/global-list.conf
+curl https://testingcf.jsdelivr.net/gh/jklolixxs/SmartDNS_Rule@main/docs/client-proxy/smartdns.conf > /opt/smartdns/smartdns.conf && curl https://testingcf.jsdelivr.net/gh/jklolixxs/SmartDNS_Rule@main/docs/client-proxy/docker-compose.yml > /opt/docker-compose.yml && curl https://testingcf.jsdelivr.net/gh/jklolixxs/SmartDNS_Rule@release-rules/blackmatrix7/china-list.conf > /opt/smartdns/rules/china-list.conf && curl https://testingcf.jsdelivr.net/gh/jklolixxs/SmartDNS_Rule@release-rules/blackmatrix7/global-list.conf > /opt/smartdns/rules/global-list.conf
 ```
 
 （如果下载不成功，请自行打开代理后，再次执行）  
